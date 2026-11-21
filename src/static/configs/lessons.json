@@ -1,0 +1,109 @@
+{
+    "lessons" : [
+            {
+                "lesson_number" : 1,
+                "img_source" : "/static/img/signs/A.jpg",
+                "letter" : "A"
+            },
+            {
+                "lesson_number" : 2,
+                "img_source" : "/static/img/signs/B.jpg",
+                "letter" : "B"
+            },
+            {
+                "lesson_number" : 3,
+                "img_source" : "/static/img/signs/C.jpg",
+                "letter" : "C"
+            },
+            {
+                "lesson_number" : 4,
+                "img_source" : "/static/img/signs/E.jpg",
+                "letter" : "E"
+            },
+            {
+                "lesson_number" : 5,
+                "img_source" : "/static/img/signs/I.jpg",
+                "letter" : "I"
+            },
+            {
+                "lesson_number" : 6,
+                "img_source" : "/static/img/signs/L.jpg",
+                "letter" : "L"
+            },
+            {
+                "lesson_number" : 7,
+                "img_source" : "/static/img/signs/M.jpg",
+                "letter" : "M"
+            },
+            {
+                "lesson_number" : 8,
+                "img_source" : "/static/img/signs/N.jpg",
+                "letter" : "N"
+            },
+            {
+                "lesson_number" : 9,
+                "img_source" : "/static/img/signs/O.jpg",
+                "letter" : "O"
+            },
+            {
+                "lesson_number" : 10,
+                "img_source" : "/static/img/signs/P.jpg",
+                "letter" : "P"
+            },
+            {
+                "lesson_number" : 11,
+                "img_source" : "/static/img/signs/R.jpg",
+                "letter" : "R"
+            },
+            {
+                "lesson_number" : 12,
+                "img_source" : "/static/img/signs/S.jpg",
+                "letter" : "S"
+            },
+            {
+                "lesson_number" : 13,
+                "img_source" : "/static/img/signs/T.jpg",
+                "letter" : "T"
+            },
+            {
+                "lesson_number" : 14,
+                "img_source" : "/static/img/signs/U.jpg",
+                "letter" : "U"
+            },
+            {
+                "lesson_number" : 15,
+                "img_source" : "/static/img/signs/W.jpg",
+                "letter" : "W"
+            },
+            {
+                "lesson_number" : 16,
+                "img_source" : "/static/img/signs/Y.jpg",
+                "letter" : "Y"
+            },
+            {
+                "lesson_number" : 17,
+                "img_source" : "/static/img/signs/1.jpg",
+                "letter" : "1"
+            },
+            {
+                "lesson_number" : 18,
+                "img_source" : "/static/img/signs/2.jpg",
+                "letter" : "2"
+            },
+            {
+                "lesson_number" : 19,
+                "img_source" : "/static/img/signs/3.jpg",
+                "letter" : "3"
+            },
+            {
+                "lesson_number" : 20,
+                "img_source" : "/static/img/signs/4.jpg",
+                "letter" : "4"
+            },
+            {
+                "lesson_number" : 21,
+                "img_source" : "/static/img/signs/5.jpg",
+                "letter" : "5"
+            }
+        ]
+}

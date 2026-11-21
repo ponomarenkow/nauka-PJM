@@ -1,0 +1,115 @@
+# wrong datasets, some dynamic letters not removed
+
+# mixed datasets for training and testing
+
+KNN, GNB, DT, MLP
+balanced accuracy
+[0.79503959 0.68049165 0.70463223 0.81686798]
+recall
+[0.79503959 0.68049165 0.70463223 0.81686798]
+precision
+[0.83455324 0.67239659 0.71633429 0.83804695]
+
+# testing ensured on "unknown" hands
+
+    # first set training, second testing
+
+KNN, GNB, DT, MLP
+balanced accuracy
+[0.51703302 0.41285615 0.40991756 0.59759966]
+recall
+[0.29544744 0.2277827  0.22616141 0.35413313]
+precision
+[0.33947936 0.33526176 0.32297791 0.36348587]
+
+    # two splits, sets swapped and average taken
+
+KNN, GNB, DT, MLP
+balanced accuracy
+[0.38151139 0.33143966 0.3279192  0.43341923]
+recall
+[0.2707186  0.23890294 0.23604113 0.31168597]
+precision
+[0.30779752 0.28051394 0.27274195 0.31355556]
+
+
+
+# corrected datasets
+
+    # mixed datasets for training and testing
+
+# 5 splits 2 repeats
+
+KNN, GNB, DT, MLP
+balanced accuracy
+[0.77966281 0.68999167 0.70474228 0.81051959]
+recall
+[0.77966281 0.68999167 0.70474228 0.81051959]
+precision
+[0.82158551 0.69097143 0.71974747 0.84574064]
+
+MLP
+1000 epochs
+0.9461835928522078
+
+DNN
+accuracy
+0.8889854671705534
+
+balanced accuracy (without x and v)
+0.863775806970926
+0.8697312367922828 (only right hand)
+0.8677062671770026 (corrected output layer, random seed 20)
+0.8892494997852625 (corrected full set)
+
+CNN
+0.7386273762756047
+
+
+
+trained on whole dataset: 0.9131538554348334
+
+without v, x and numbers
+accuracy
+0.9182539682539682
+
+# 10 splits 2 repeats
+
+KNN, GNB, DT, MLP
+balanced accuracy
+[0.78771097 0.68368705 0.711334   0.81741557]
+recall
+[0.78771097 0.68368705 0.711334   0.81741557]
+precision
+[0.81795481 0.6859469  0.72693437 0.84433559]
+
+# 20 splits 2 repeats
+
+KNN, GNB, DT, MLP
+balanced accuracy
+[0.803711   0.69279251 0.72834746 0.82493007]
+recall
+[0.803711   0.68738217 0.72428882 0.82400801]
+precision
+[0.82966216 0.69876106 0.73468082 0.84979758]
+
+    # testing on different hands, testing data smaller size
+
+KNN, GNB, DT, MLP
+balanced accuracy
+[1.         0.87333333 0.86       0.86      ]
+recall
+[1.         0.62380952 0.5375     0.61428571]
+precision
+[1.         0.65318816 0.5624241  0.63172043]
+
+
+
+
+
+Final final dataset:
+
+CNN
+0.9126315124460108
+DNN
+0.9214149207716329

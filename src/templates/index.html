@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <title>Nauka PJM</title>
+        <link rel="icon" href="{{ url_for('static', path='/img/icon.png') }}">
+        <meta name="color-scheme" content="dark light">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="NP">
+        <meta name="description" content="Program wspomagający naukę polskiego języka migowego.">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', path='/styles/style.css') }}">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', path='/styles/main.css') }}">
+        <script src="{{ url_for('static', path='/script.js') }}" defer></script>
+        <script src="{{ url_for('static', path='/scripts/account.js') }}" defer></script>
+    </head>
+    <body>
+        <header>
+            <button type="button" id="login-panel-button" aria-label="konto i ustawienia" onclick="openLoginPanel()">
+                <div id="head"></div>
+                <div id="body"></div>
+                <p>nie zalogowano</p>
+            </button>
+        </header>
+        <!-- <h1>Witaj, {{username}}!</h1> -->
+        <div id="tile-container">
+            {% include 'lesson_tile.html' %}
+            {% block lesson_tile %}{% endblock %}
+        </div>
+        <div id="login-panel">
+            <div>
+                <button type="button" class="choice" id="register-choice" onclick="changeLoginMode()" disabled>Rejestracja</button>
+                <button type="button" class="choice" id="login-choice" onclick="changeLoginMode()">Logowanie</button>
+                <p id="register-info">Zarejestruj się, aby zapisywać swoje postępy i ustawienia.</p>
+                <div>
+                    <label for="username">Nazwa użytkownika</label>
+                    <input type="text" name="username" id="username-input">
+                </div>
+                <div>
+                    <label for="password">Hasło</label>
+                    <input type="password" name="password" id="password-input">
+                </div>
+                <div id="register-options">
+                    <label for="password-confirm">Potwierdź hasło</label>
+                    <input type="password" name="password-confirm" id="confirm-input">
+                    <p>
+                        Ręka preferowana do migania:
+                    </p>
+                    <div>
+                        <input type="radio" name="hand" id="right" value="True" checked>
+                        <label for="right">prawa</label>
+                    </div>
+                    <div>
+                        <input type="radio" name="hand" id="left" value="False">
+                        <label for="left">lewa</label>
+                    </div>
+                </div>
+                <button type="button" id="register-button" onclick="register()">Zarejestruj</button>
+                <button type="button" id="login-button" onclick="login()">Zaloguj</button>
+            </div>
+        </div>
+        <div id="clickable-obstruction"></div>
+    </body>
+</html>

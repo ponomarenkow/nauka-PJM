@@ -1,0 +1,96 @@
+{
+    "tasks" : [
+            {
+                "letter" : "A",
+                "img_source" : "/static/img/signs/A.png"
+            },
+            {
+                "letter" : "B",
+                "img_source" : "/static/img/signs/B.png"
+            },
+            {
+                "letter" : "C",
+                "img_source" : "/static/img/signs/C.png"
+            },
+            {
+                "letter" : "E",
+                "img_source" : "/static/img/signs/E.png"
+            },
+            {
+                "letter" : "I",
+                "img_source" : "/static/img/signs/I.png"
+            },
+            {
+                "letter" : "L",
+                "img_source" : "/static/img/signs/L.png"
+            },
+            {
+                "letter" : "M",
+                "img_source" : "/static/img/signs/M.png"
+            },
+            {
+                "letter" : "N",
+                "img_source" : "/static/img/signs/N.png"
+            },
+            {
+                "letter" : "O",
+                "img_source" : "/static/img/signs/O.png"
+            },
+            {
+                "letter" : "P",
+                "img_source" : "/static/img/signs/P.png"
+            },
+            {
+                "letter" : "Q",
+                "img_source" : "/static/img/signs/Q.png"
+            },
+            {
+                "letter" : "R",
+                "img_source" : "/static/img/signs/R.png"
+            },
+            {
+                "letter" : "S",
+                "img_source" : "/static/img/signs/S.png"
+            },
+            {
+                "letter" : "T",
+                "img_source" : "/static/img/signs/T.png"
+            },
+            {
+                "letter" : "U",
+                "img_source" : "/static/img/signs/U.png"
+            },
+            {
+                "letter" : "W",
+                "img_source" : "/static/img/signs/W.png"
+            },
+            {
+                "letter" : "Y",
+                "img_source" : "/static/img/signs/Y.png"
+            },
+            {
+                "letter" : "1",
+                "img_source" : "/static/img/signs/1.png"
+            },
+            {
+                "letter" : "2",
+                "img_source" : "/static/img/signs/2.png"
+            },
+            {
+                "letter" : "3",
+                "img_source" : "/static/img/signs/3.png"
+            },
+            {
+                "letter" : "4",
+                "img_source" : "/static/img/signs/4.png"
+            },
+            {
+                "letter" : "5",
+                "img_source" : "/static/img/signs/5.png"
+            },
+            {
+                "letter" : "None",
+                "img_source" : "/static/img/pjm-symbol.png"
+            }
+        ]
+}

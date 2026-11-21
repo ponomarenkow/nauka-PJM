@@ -1,0 +1,4 @@
+Żeby pytało o pozwolenie na kamerę:
+chrome://flags
+insecure-origin-treated-as-secure
+dodać adres IP serwera z portem (razem z http://) i zresetować

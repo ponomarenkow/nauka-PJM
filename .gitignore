@@ -1,0 +1,11 @@
+archive/*/
+archive/*.png
+archive/PJM-images_laput.csv
+
+data/*/
+
+src/static/data/*.json
+
+__pycache__
+
+venv/

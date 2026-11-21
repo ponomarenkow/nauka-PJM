@@ -1,0 +1,21 @@
+{% block gesture_excercise %}
+<div class="ex-container">
+<div>
+    <p>
+        Powtórz literę: {{letter}}
+    </p>
+    <img src="{{img}}" alt="{{letter}}" id="instruction">
+</div>
+<p id="waiting">
+    Oczekiwanie na obraz z kamery...
+</p>
+<div id="video-container">
+    <video id="video">Zezwól stronie na korzystanie z kamery.</video>
+    <p id="loading">Ładowanie modelu rozpoznawania dłoni...</p>
+    <canvas id="landmarks-canvas"></canvas>
+    <p id="counter"></p>
+    <p id="feedback"></p>
+</div>
+</div>
+
+{% endblock %}

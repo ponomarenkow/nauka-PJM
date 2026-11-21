@@ -1,0 +1,10 @@
+{% block task_tile %}
+
+{% for tile in tiles %}
+<a href="/pozyskiwanie-{{ tile.letter }}" class="tile">
+    <h2>{{ tile.letter }}</h2>
+    <img src="{{tile.img_source}}" alt="{{tile.letter}}">
+</a>
+{% endfor %}
+
+{% endblock %}

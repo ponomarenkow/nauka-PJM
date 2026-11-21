@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <title>Nauka PJM</title>
+        <link rel="icon" href="{{ url_for('static', path='/img/icon.png') }}">
+        <meta name="color-scheme" content="dark light">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="NP">
+        <meta name="description" content="Program wspomagający naukę polskiego języka migowego.">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', path='/styles/style.css') }}">
+        <script src="{{ url_for('static', path='/script.js') }}" defer></script>
+    </head>
+    <body>
+        <h1>Witaj, {{username}}!</h1>
+        {% include 'task_tile.html' %}
+        {% block task_tile %}{% endblock %}
+    </body>
+</html>

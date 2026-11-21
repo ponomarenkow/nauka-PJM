@@ -1,0 +1,44 @@
+{
+    "lessons": [
+        {
+            "lesson_number" : 1,
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "A",
+                    "img": "A.png"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "A",
+                    "imgs": ["A.png", "I.png", "E.png", "M.png"],
+                    "correct": "A.png"
+                },
+                {
+                    "type": "show-repeat",
+                    "sign": "B",
+                    "img": "B.png"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "B",
+                    "imgs": ["B.png", "A.png", "W.png", "5.png"],
+                    "correct": "B.png"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "B"
+                },
+                {
+                    "type": "pairs",
+                    "sings": ["A", "B"],
+                    "imgs": ["A.png", "B.png"]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "BABA"
+                }
+            ]
+        }
+    ]
+}

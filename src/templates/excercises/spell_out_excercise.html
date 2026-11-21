@@ -1,0 +1,18 @@
+{% block spellout_excercise %}
+
+<div>
+    <p>
+        Przeliteruj: {{word}}
+    </p>
+</div>
+<p id="waiting">
+    Oczekiwanie na obraz z kamery...
+</p>
+<div id="video-container">
+    <video id="video">Zezwól stronie na korzystanie z kamery.</video>
+    <div id="frame"></div>
+    <p id="counter"></p>
+    <p id="feedback"></p>
+</div>
+
+{% endblock %}
