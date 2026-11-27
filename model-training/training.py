@@ -37,17 +37,19 @@ for i, (train, test) in enumerate(kfold.split(X, Y)):
 
 heading = ["", "KNN", "GNB", "DT", "RF", "SVM", "MLP"]
 row1 = ["BA"]
+row1b = ["BA std"]
 row2 = ["Rec"]
 row3 = ["Prec"]
 
 row1.extend(np.average(acc, axis=1))
+row1b.extend(np.std(acc, axis=1))
 row2.extend(np.average(rec, axis=1))
 row3.extend(np.average(prec, axis=1))
 
-table = [heading, row1, row2, row3]
+table = [heading, row1, row1b, row2, row3]
 
 print(tabulate(table))
 
 df = pd.DataFrame(table)
-df.to_csv("model-training/results/simple_models_final.csv", index=False)
+df.to_csv("model-training/results/simple_models_final_with_std.csv", index=False)
 

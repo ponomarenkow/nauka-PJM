@@ -8,7 +8,7 @@ try:
     from pydantic import BaseModel
 
     import json
-    import os
+    # import os
     # import base64
     # from urllib.request import urlretrieve
 
@@ -21,7 +21,7 @@ try:
     import jwt
     from jwt.exceptions import InvalidTokenError
 
-    from secrects import token_hex
+    from secrets import token_hex
 
     # import torch
     # from torch import nn
