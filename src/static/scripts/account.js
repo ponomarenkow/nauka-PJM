@@ -1,3 +1,9 @@
+menu = document.getElementById("menu");
+loggedUser = document.querySelectorAll(".logged-user");
+logoutButton = document.getElementById("logout-button");
+delayInput = document.getElementById("delay-input");
+select = document.getElementById("handedness-select");
+loginPanelButton = document.getElementById("login-panel-button");
 loginPanel = document.getElementById("login-panel");
 obstruction = document.getElementById("clickable-obstruction");
 registerInfo = document.getElementById("register-info");
@@ -18,7 +24,23 @@ if(localStorage.getItem("token")){
     token = localStorage.getItem("token");
 }
 
+let username = null;
+if(localStorage.getItem("username")){
+    username = localStorage.getItem("username");
+    updateUsername();
+}
+
+if(localStorage.getItem("delay")){
+    delayInput.value = parseInt(localStorage.getItem("delay"));
+}
+
+if(localStorage.getItem("rightHanded") && localStorage.getItem("rightHanded") !== "true"){
+  select.value = "left";
+}
+
 obstruction.addEventListener("click", closeLoginPanel);
+delayInput.addEventListener("change", updateDelay);
+select.addEventListener("change", updateHandedness);
 
 function openLoginPanel(){
     loginPanel.style.display = "flex";
@@ -29,6 +51,29 @@ function closeLoginPanel(){
     loginPanel.style.display = "none";
     obstruction.style.display = "none";
 }
+
+function updateDelay(){
+    localStorage.setItem("delay", delayInput.value);
+}
+
+function updateHandedness(){
+    if(select.value == "right"){
+        localStorage.setItem("rightHanded", "true");
+    }
+    else if (select.value == "left"){
+        localStorage.setItem("rightHanded", "false");
+    }
+}
+
+function openMenu(){
+    if (menu.style.display == "none"){
+        menu.style.display = "block";
+    }
+    else {
+        menu.style.display = "none";
+    }
+}
+
 
 function changeLoginMode(mode){
     registerMode = !registerMode;
@@ -111,6 +156,7 @@ async function login(){
     if (await getToken(usernameInput.value, passwordInput.value)){
         closeLoginPanel();
         alert("Zalogowano!");
+        setUsername(usernameInput.value);
         getProgress();
     }
 }
@@ -169,11 +215,32 @@ async function getProgress() {
         }
         else {
             alert("Nie udało się załadować postępów.")
-            token = null
-            localStorage.removeItem("token")
+            token = null;
+            localStorage.removeItem("token");
         }
 
     }
+}
+
+function setUsername(name){
+    username = name;
+    localStorage.setItem("username", username);
+    updateUsername();
+}
+
+function updateUsername(){
+    loggedUser[0].textContent = username;
+    loggedUser[1].textContent = username;
+    loginPanelButton.style.display = "none";
+    logoutButton.style.display = "block";
+}
+
+function logOut(){
+    token = null;
+    localStorage.removeItem("token");
+    username = null;
+    localStorage.removeItem("username");
+    window.location.reload();
 }
 
 getProgress();

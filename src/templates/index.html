@@ -15,13 +15,32 @@
     </head>
     <body>
         <header>
-            <button type="button" id="login-panel-button" aria-label="konto i ustawienia" onclick="openLoginPanel()">
+            <button type="button" class="menu-button" aria-label="konto i ustawienia" onclick="openMenu()">
                 <div id="head"></div>
                 <div id="body"></div>
-                <p>nie zalogowano</p>
+                <span class="logged-user">nie zalogowano</span>
             </button>
+        <div id="menu">
+            <button type="button" class="menu-button" aria-label="konto i ustawienia" onclick="openMenu()">
+                <div id="head"></div>
+                <div id="body"></div>
+                <span class="logged-user">nie zalogowano</span>
+            </button>
+            <div>
+                <label for="handedness">Preferowana ręka</label>
+                <select name="handedness" id="handedness-select"> 
+                    <option value="right">prawa</option>
+                    <option value="left">lewa</option>
+                </select>
+            </div>
+            <div>
+                <label for="delay">Opóźnienie samowyzwalacza (s)</label>
+                <input type="number" name="delay" id="delay-input" min="0", max="30" value="0">
+            </div>
+            <button type="button" id="login-panel-button" onclick="openLoginPanel()">Zaloguj/zarejestruj</button>
+            <button type="button" id="logout-button" onclick="logOut()">Wyloguj</button>
+        </div>
         </header>
-        <!-- <h1>Witaj, {{username}}!</h1> -->
         <div id="tile-container">
             {% include 'lesson_tile.html' %}
             {% block lesson_tile %}{% endblock %}

@@ -1,5 +1,5 @@
 :root {
-    --accent-color: rgb(0, 0, 210);
+    --accent-color: rgb(32, 126, 241);
 }
 
 header {
@@ -32,6 +32,7 @@ header {
     margin-top: 0.5rem;
     margin-left: auto;
     margin-right: auto;
+    border: dashed 3px black;
     border-radius: 50%;
 }
 
@@ -49,6 +50,7 @@ a .locked {
     background-color: transparent;
     border: 3px solid black;
     border-radius: 50%;
+    flex-shrink: 0;
 }
 
 #body {
@@ -56,14 +58,34 @@ a .locked {
     height: 3rem;
     background-color: transparent;
     border-top: 3px solid black;
-    /* border-left: 3px solid black;
-    border-right: 3px solid black; */
     border-radius: 50%;
+    flex-shrink: 0;
 }
 
-#login-panel-button {
+#menu {
+    display: none;
+    position: absolute;
+    width: min(600px, max-content, 95vw);
+    padding: 1rem;
+    top: 0;
+    right: 0;
+    z-index: 30;
+    background-color: rgb(245, 245, 245);
+}
+
+#logout-button {
+    display: none;
+}
+
+.menu-button {
+    margin: 0.5rem;
+    height: max-content;
     background-color: transparent;
     border: none;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
 }
 
 #login-panel {
@@ -82,6 +104,17 @@ a .locked {
     box-shadow: 20px 40px 20px rgba(15, 15, 15, 0.685);
 }
 
+#clickable-obstruction{
+    display: none;
+    position: absolute;
+    z-index: 5;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
 #login-button {
     display: none;
 }
@@ -92,7 +125,15 @@ a .locked {
 }
 
 @media (prefers-color-scheme: dark){
-    #login-panel {
+    :root {
+        --accent-color: rgb(0, 0, 210);
+    }
+
+    .tile img {
+        border: none;
+    }
+    
+    #login-panel, #menu {
         background-color: rgb(90, 90, 90);
     }
 }
