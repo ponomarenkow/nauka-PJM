@@ -3,7 +3,7 @@
 {% for tile in tiles %}
 <a href="/lekcja{{ tile.lesson_number }}" class="tile">
     <h2>Lekcja {{ tile.lesson_number }}</h2>
-    <img src="{{tile.img_source}}" alt="{{tile.letter}}">
+    <img src="{{url_for('static', path=img_path + tile.icon)}}" alt="{{tile.alt}}">
 </a>
 {% endfor %}
 

@@ -13,18 +13,45 @@
         <script src="{{ url_for('static', path='/scripts/landmarks.js') }}" type="module" defer></script>
         <script src="{{ url_for('static', path='/scripts/lesson.js') }}" type="module" defer></script>
     </head>
-    <body>
+    <body data-lesson="{{ lesson_number }}", data-count="{{ lesson_count }}">
         <header>
             <a href="/" id="back-arrow">&larr;</a>
         </header>
         <h1>Lekcja {{ lesson_number }}</h1>
         
-            {% include 'excercises/gesture_excercise.html' %}
-            {% block gesture_excercise %}{% endblock %}
+        {% for ex in exercises %}
+            {% set lp = loop %}
+            {% if ex.type == "show-repeat" %}
+                {% include 'exercises/gesture_exercise.html' %}
+            {% elif ex.type == "show-from-memory" %}
+                {% include 'exercises/gesture_memory_exercise.html' %}
+            {% elif ex.type == "choose-photo" %}
+                {% include 'exercises/choice_exercise.html' %}
+            {% elif ex.type == "pairs" %}
+                {% include 'exercises/pairs_exercise.html' %}
+            {% elif ex.type == "spell-out" %}
+                {% include 'exercises/spell_out_exercise.html' %}
+            {% endif %}
+
+        {% endfor %}
+
+        <div id="video-container">
+            <video id="video">Zezwól stronie na korzystanie z kamery.</video>
+            <p id="loading">
+                Oczekiwanie na obraz z kamery...
+            </p>
+            <canvas id="landmarks-canvas"></canvas>
+            <p id="counter"></p>
+            <p id="feedback"></p>
+        </div>
             
-        <div id="button-container">
-            <button id="check-button" onclick="check('{{letter}}', {{lesson_number}})">Sprawdź</button>
-            <a href="javascript:" id="next">Dalej</a>
+        <div id="results">
+            <h2>Ukończono lekcję!</h2>
+            <p>Twój wynik: <span id="scored">0</span>/<span id="all-points">0</span></p>
+            <div class="button-container">
+            <button type="button" id="next" onclick="nextLesson()">Następna lekcja</button>
+            <button type="button" id="retake" onclick="window.location.reload()">Spróbuj ponownie</button>
+            </div>
         </div>
         <canvas id="img-helper-full"></canvas>
         <canvas id="img-helper"></canvas>

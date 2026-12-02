@@ -1,0 +1,15 @@
+<div class="ex-container" id="ex{{lp.index}}" data-type="{{ex.type}}">
+    <div>
+    <div>
+        <h2>
+            Przeliteruj: {{ex.word}}
+        </h2>
+    </div>
+    <!-- Video goes here -->
+    <p class="detected"></p>
+    </div>
+    <div class="button-container">
+        <button class="check-button" onclick="spellOut('{{ex.word}}', {{lp.index}})">Rozpocznij</button>
+        <button class="next-ex-button" onclick="nextExercise({{lp.index}})">Dalej</button>
+    </div>
+</div>

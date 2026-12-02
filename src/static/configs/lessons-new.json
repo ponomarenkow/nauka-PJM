@@ -2,28 +2,47 @@
     "lessons": [
         {
             "lesson_number" : 1,
+            "icon": "A.jpg",
+            "alt": "A",
             "exercises": [
                 {
                     "type": "show-repeat",
                     "sign": "A",
-                    "img": "A.png"
+                    "img": "A.jpg"
                 },
                 {
                     "type": "choose-photo",
                     "sign": "A",
-                    "imgs": ["A.png", "I.png", "E.png", "M.png"],
-                    "correct": "A.png"
+                    "imgs": ["A.jpg", "I.jpg", "E.jpg", "M.jpg"],
+                    "correct": "A.jpg"
                 },
+                {
+                    "type": "show-from-memory",
+                    "sign": "A"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 2,
+            "icon": "B.jpg",
+            "alt": "B",
+            "exercises": [
                 {
                     "type": "show-repeat",
                     "sign": "B",
-                    "img": "B.png"
+                    "img": "B.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "A",
+                    "imgs": ["A.jpg", "I.jpg", "E.jpg", "M.jpg"],
+                    "correct": "A.jpg"
                 },
                 {
                     "type": "choose-photo",
                     "sign": "B",
-                    "imgs": ["B.png", "A.png", "W.png", "5.png"],
-                    "correct": "B.png"
+                    "imgs": ["B.jpg", "A.jpg", "W.jpg", "5.jpg"],
+                    "correct": "B.jpg"
                 },
                 {
                     "type": "show-from-memory",
@@ -31,12 +50,762 @@
                 },
                 {
                     "type": "pairs",
-                    "sings": ["A", "B"],
-                    "imgs": ["A.png", "B.png"]
+                    "pairs": [
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "B", "img": "B.jpg"}
+                    ]
                 },
                 {
                     "type": "spell-out",
                     "word": "BABA"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 3,
+            "icon": "C.jpg",
+            "alt": "C",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "C",
+                    "img": "C.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "A"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "C",
+                    "imgs": ["C.jpg", "L.jpg", "E.jpg", "O.jpg"],
+                    "correct": "C.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "C"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "B", "img": "B.jpg"},
+                        {"sign": "C", "img": "C.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "BACA"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "ABC"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 4,
+            "icon": "E.jpg",
+            "alt": "E",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "E",
+                    "img": "E.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "B"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "E",
+                    "imgs": ["E.jpg", "N.jpg", "M.jpg", "P.jpg"],
+                    "correct": "E.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "E"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "B", "img": "B.jpg"},
+                        {"sign": "C", "img": "C.jpg"},
+                        {"sign": "E", "img": "E.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "BEA"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 5,
+            "icon": "I.jpg",
+            "alt": "I",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "I",
+                    "img": "I.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "C",
+                    "imgs": ["C.jpg", "S.jpg", "N.jpg", "1.jpg"],
+                    "correct": "C.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "I",
+                    "imgs": ["I.jpg", "L.jpg", "W.jpg", "A.jpg"],
+                    "correct": "I.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "I"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "B", "img": "B.jpg"},
+                        {"sign": "C", "img": "C.jpg"},
+                        {"sign": "I", "img": "I.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "BABCIA"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 6,
+            "icon": "L.jpg",
+            "alt": "L",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "L",
+                    "img": "L.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "E"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "L",
+                    "imgs": ["L.jpg", "I.jpg", "2.jpg", "P.jpg"],
+                    "correct": "L.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "L"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "B", "img": "B.jpg"},
+                        {"sign": "L", "img": "L.jpg"},
+                        {"sign": "E", "img": "E.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "BALE"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "LILA"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 7,
+            "icon": "M.jpg",
+            "alt": "M",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "M",
+                    "img": "M.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "I"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "M",
+                    "imgs": ["M.jpg", "N.jpg", "E.jpg", "5.jpg"],
+                    "correct": "M.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "M"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "E", "img": "E.jpg"},
+                        {"sign": "I", "img": "I.jpg"},
+                        {"sign": "B", "img": "B.jpg"},
+                        {"sign": "M", "img": "M.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "MAMA"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "LAMA"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 8,
+            "icon": "N.jpg",
+            "alt": "N",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "N",
+                    "img": "N.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "I",
+                    "imgs": ["I.jpg", "L.jpg", "M.jpg", "U.jpg"],
+                    "correct": "I.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "N",
+                    "imgs": ["N.jpg", "M.jpg", "E.jpg", "P.jpg"],
+                    "correct": "N.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "N"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "L", "img": "L.jpg"},
+                        {"sign": "M", "img": "M.jpg"},
+                        {"sign": "N", "img": "N.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "BANAN"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "NELA"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 9,
+            "icon": "O.jpg",
+            "alt": "O",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "O",
+                    "img": "O.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "C"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "O",
+                    "imgs": ["O.jpg", "L.jpg", "S.jpg", "Y.jpg"],
+                    "correct": "O.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "O"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "C", "img": "C.jpg"},
+                        {"sign": "L", "img": "L.jpg"},
+                        {"sign": "E", "img": "E.jpg"},
+                        {"sign": "O", "img": "O.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "MONO"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "BENIO"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 10,
+            "icon": "P.jpg",
+            "alt": "P",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "P",
+                    "img": "P.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "L"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "P",
+                    "imgs": ["P.jpg", "M.jpg", "E.jpg", "O.jpg"],
+                    "correct": "P.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "P"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "M", "img": "M.jpg"},
+                        {"sign": "O", "img": "O.jpg"},
+                        {"sign": "P", "img": "P.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "PANI"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "POMOC"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 11,
+            "icon": "R.jpg",
+            "alt": "R",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "R",
+                    "img": "R.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "E"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "R",
+                    "imgs": ["R.jpg", "L.jpg", "Y.jpg", "2.jpg"],
+                    "correct": "R.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "R"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "R", "img": "R.jpg"},
+                        {"sign": "O", "img": "O.jpg"},
+                        {"sign": "P", "img": "P.jpg"},
+                        {"sign": "N", "img": "N.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "RAMA"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "BARBARA"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 12,
+            "icon": "S.jpg",
+            "alt": "S",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "S",
+                    "img": "S.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "P"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "S",
+                    "imgs": ["S.jpg", "T.jpg", "L.jpg", "O.jpg"],
+                    "correct": "S.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "S"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "P", "img": "P.jpg"},
+                        {"sign": "I", "img": "I.jpg"},
+                        {"sign": "O", "img": "O.jpg"},
+                        {"sign": "S", "img": "S.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "PIES"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "SERCE"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 13,
+            "icon": "T.jpg",
+            "alt": "T",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "T",
+                    "img": "T.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "T",
+                    "imgs": ["T.jpg", "S.jpg", "2.jpg", "R.jpg"],
+                    "correct": "T.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "T"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "O", "img": "O.jpg"},
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "E", "img": "E.jpg"},
+                        {"sign": "T", "img": "T.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "SIOSTRA"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "TEMAT"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 14,
+            "icon": "U.jpg",
+            "alt": "U",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "U",
+                    "img": "U.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "U",
+                    "imgs": ["U.jpg", "W.jpg", "3.jpg", "B.jpg"],
+                    "correct": "U.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "U"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "U", "img": "U.jpg"},
+                        {"sign": "S", "img": "S.jpg"},
+                        {"sign": "P", "img": "P.jpg"},
+                        {"sign": "L", "img": "L.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "PUMA"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "USTA"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "MUMIA"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 15,
+            "icon": "W.jpg",
+            "alt": "W",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "W",
+                    "img": "W.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "W",
+                    "imgs": ["W.jpg", "L.jpg", "U.jpg", "A.jpg"],
+                    "correct": "W.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "W"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "U", "img": "U.jpg"},
+                        {"sign": "R", "img": "R.jpg"},
+                        {"sign": "W", "img": "W.jpg"},
+                        {"sign": "C", "img": "C.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "WANNA"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "PIWO"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "TOWAR"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 16,
+            "icon": "Y.jpg",
+            "alt": "Y",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "Y",
+                    "img": "Y.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "Y",
+                    "imgs": ["Y.jpg", "L.jpg", "I.jpg", "2.jpg"],
+                    "correct": "Y.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "Y"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "E", "img": "E.jpg"},
+                        {"sign": "S", "img": "S.jpg"},
+                        {"sign": "Y", "img": "Y.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "YETI"
+                },
+                {
+                    "type": "spell-out",
+                    "word": "ANTYMONOPOLISTA"
+                }
+            ]
+        },
+        {
+            "lesson_number" : 17,
+            "icon": "1.jpg",
+            "alt": "1",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "1",
+                    "img": "1.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "1",
+                    "imgs": ["1.jpg", "I.jpg", "2.jpg", "R.jpg"],
+                    "correct": "1.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "1"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "L", "img": "L.jpg"},
+                        {"sign": "O", "img": "O.jpg"},
+                        {"sign": "1", "img": "1.jpg"}
+                    ]
+                }
+            ]
+        },
+        {
+            "lesson_number" : 18,
+            "icon": "2.jpg",
+            "alt": "2",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "2",
+                    "img": "2.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "2",
+                    "imgs": ["2.jpg", "1.jpg", "L.jpg", "C.jpg"],
+                    "correct": "2.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "2"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "S", "img": "S.jpg"},
+                        {"sign": "B", "img": "B.jpg"},
+                        {"sign": "R", "img": "R.jpg"},
+                        {"sign": "2", "img": "2.jpg"}
+                    ]
+                }
+            ]
+        },
+        {
+            "lesson_number" : 19,
+            "icon": "3.jpg",
+            "alt": "3",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "3",
+                    "img": "3.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "3",
+                    "imgs": ["3.jpg", "W.jpg", "N.jpg", "M.jpg"],
+                    "correct": "3.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "3"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "T", "img": "T.jpg"},
+                        {"sign": "U", "img": "U.jpg"},
+                        {"sign": "C", "img": "C.jpg"},
+                        {"sign": "3", "img": "3.jpg"}
+                    ]
+                }
+            ]
+        },
+        {
+            "lesson_number" : 20,
+            "icon": "4.jpg",
+            "alt": "4",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "4",
+                    "img": "4.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "4",
+                    "imgs": ["4.jpg", "M.jpg", "B.jpg", "E.jpg"],
+                    "correct": "4.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "4"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "P", "img": "P.jpg"},
+                        {"sign": "M", "img": "M.jpg"},
+                        {"sign": "Y", "img": "Y.jpg"},
+                        {"sign": "4", "img": "4.jpg"}
+                    ]
+                }
+            ]
+        },
+        {
+            "lesson_number" : 21,
+            "icon": "5.jpg",
+            "alt": "5",
+            "exercises": [
+                {
+                    "type": "show-repeat",
+                    "sign": "5",
+                    "img": "5.jpg"
+                },
+                {
+                    "type": "choose-photo",
+                    "sign": "5",
+                    "imgs": ["5.jpg", "M.jpg", "B.jpg", "N.jpg"],
+                    "correct": "5.jpg"
+                },
+                {
+                    "type": "show-from-memory",
+                    "sign": "5"
+                },
+                {
+                    "type": "pairs",
+                    "pairs": [
+                        {"sign": "1", "img": "1.jpg"},
+                        {"sign": "3", "img": "3.jpg"},
+                        {"sign": "4", "img": "4.jpg"},
+                        {"sign": "5", "img": "5.jpg"}
+                    ]
+                },
+                {
+                    "type": "spell-out",
+                    "word": "12345"
                 }
             ]
         }

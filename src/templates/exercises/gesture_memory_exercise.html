@@ -1,0 +1,17 @@
+<!-- {% block gesture_memory_exercie %} -->
+<div class="ex-container" id="ex{{lp.index}}" data-type="{{ex.type}}">
+<div>
+<div>
+<h2>
+    Pokaż znak: {{ex.sign}}
+</h2>
+</div>
+<!-- Video goes here -->
+</div>
+<div class="button-container">
+    <button class="check-button" onclick="checkSign('{{ex.sign}}', {{lp.index}})">Sprawdź</button>
+    <button class="next-ex-button" onclick="nextExercise({{lp.index}})">Dalej</button>
+</div>
+</div>
+
+<!-- {% endblock %} -->

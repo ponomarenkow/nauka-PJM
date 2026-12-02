@@ -1,0 +1,28 @@
+<div class="ex-container" id="ex{{lp.index}}" data-type="{{ex.type}}" data-paircount="{{ex.pairs|length}}">
+        <h2>
+            Dopasuj pary.
+        </h2>
+    <!-- <div> -->
+        <table>
+            {% for pair in ex.pairs %}
+            <tr>
+                <td>
+                    <button type="button" onclick="checkPair('sign', '{{pair.sign}}', {{lp.index}})"  class="choice {{pair.sign}}">
+                        {{pair.sign}}
+                    </button>
+                </td>
+                <td>
+                    <button type="button" onclick="checkPair('img', '{{pair.img}}', {{lp.index}})" class="choice {{pair.img}}">
+                        <img src="{{url_for('static', path=img_path + pair.img)}}" alt="{{pair.img}}">
+                    </button>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+        <div class="button-container">
+            <button class="next-ex-button" onclick="nextExercise({{lp.index}})">Dalej</button>
+        </div>
+        
+        <!-- <p id="feedback"></p> -->
+    <!-- </div> -->
+</div>

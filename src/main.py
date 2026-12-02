@@ -51,7 +51,7 @@ users_db = "static/data/users.json"
 secret_file = "static/data/secret.json"
 
 try:
-    with open("static/configs/lessons.json") as file:
+    with open("static/configs/lessons-new.json") as file:
         configs = json.load(file)
 except:
     print("Error during loading of the configuration file. Ensure that file 'static/configs/lessons.json' exist and the environment runs from 'src' directory.")
@@ -160,7 +160,7 @@ class Token(BaseModel):
 async def home(request: Request):
     return templates.TemplateResponse(
         request=request, name="index.html", context={
-        "username" : "ExampleUser",
+        "img_path" : "/img/signs/",
         "tiles" : configs["lessons"]
         
     }
@@ -169,10 +169,16 @@ async def home(request: Request):
 @app.get("/lekcja{number}", response_class=HTMLResponse)
 async def lesson(request: Request, number: str):
     return templates.TemplateResponse(
+        # request=request, name="lesson.html", context={
+        #     "lesson_number" : number,
+        #     "letter" : configs["lessons"][int(number) - 1]["letter"],
+        #     "img": configs["lessons"][int(number) - 1]["img_source"]
+        # }
         request=request, name="lesson.html", context={
             "lesson_number" : number,
-            "letter" : configs["lessons"][int(number) - 1]["letter"],
-            "img": configs["lessons"][int(number) - 1]["img_source"]
+            "lesson_count" : len(configs["lessons"]),
+            "exercises" : configs["lessons"][int(number) - 1]["exercises"],
+            "img_path" : "/img/signs/"
         }
     )
 
