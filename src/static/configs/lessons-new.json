@@ -13,7 +13,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "A",
-                    "imgs": ["A.jpg", "I.jpg", "E.jpg", "M.jpg"],
+                    "imgs": ["I.jpg", "A.jpg", "E.jpg", "M.jpg"],
                     "correct": "A.jpg"
                 },
                 {
@@ -35,7 +35,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "A",
-                    "imgs": ["A.jpg", "I.jpg", "E.jpg", "M.jpg"],
+                    "imgs": ["O.jpg", "L.jpg", "A.jpg", "T.jpg"],
                     "correct": "A.jpg"
                 },
                 {
@@ -51,8 +51,8 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "A", "img": "A.jpg"},
-                        {"sign": "B", "img": "B.jpg"}
+                        {"sign": "A", "img": "B.jpg"},
+                        {"sign": "B", "img": "A.jpg"}
                     ]
                 },
                 {
@@ -78,7 +78,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "C",
-                    "imgs": ["C.jpg", "L.jpg", "E.jpg", "O.jpg"],
+                    "imgs": ["O.jpg", "L.jpg", "E.jpg", "C.jpg"],
                     "correct": "C.jpg"
                 },
                 {
@@ -89,8 +89,8 @@
                     "type": "pairs",
                     "pairs": [
                         {"sign": "A", "img": "A.jpg"},
-                        {"sign": "B", "img": "B.jpg"},
-                        {"sign": "C", "img": "C.jpg"}
+                        {"sign": "B", "img": "C.jpg"},
+                        {"sign": "C", "img": "B.jpg"}
                     ]
                 },
                 {
@@ -130,10 +130,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "A", "img": "A.jpg"},
-                        {"sign": "B", "img": "B.jpg"},
+                        {"sign": "A", "img": "B.jpg"},
+                        {"sign": "B", "img": "E.jpg"},
                         {"sign": "C", "img": "C.jpg"},
-                        {"sign": "E", "img": "E.jpg"}
+                        {"sign": "E", "img": "A.jpg"}
                     ]
                 },
                 {
@@ -161,7 +161,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "I",
-                    "imgs": ["I.jpg", "L.jpg", "W.jpg", "A.jpg"],
+                    "imgs": ["W.jpg", "L.jpg", "I.jpg", "A.jpg"],
                     "correct": "I.jpg"
                 },
                 {
@@ -171,10 +171,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "A", "img": "A.jpg"},
-                        {"sign": "B", "img": "B.jpg"},
-                        {"sign": "C", "img": "C.jpg"},
-                        {"sign": "I", "img": "I.jpg"}
+                        {"sign": "A", "img": "I.jpg"},
+                        {"sign": "B", "img": "A.jpg"},
+                        {"sign": "C", "img": "B.jpg"},
+                        {"sign": "I", "img": "C.jpg"}
                     ]
                 },
                 {
@@ -200,7 +200,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "L",
-                    "imgs": ["L.jpg", "I.jpg", "2.jpg", "P.jpg"],
+                    "imgs": ["2.jpg", "I.jpg", "L.jpg", "P.jpg"],
                     "correct": "L.jpg"
                 },
                 {
@@ -212,8 +212,8 @@
                     "pairs": [
                         {"sign": "A", "img": "A.jpg"},
                         {"sign": "B", "img": "B.jpg"},
-                        {"sign": "L", "img": "L.jpg"},
-                        {"sign": "E", "img": "E.jpg"}
+                        {"sign": "L", "img": "E.jpg"},
+                        {"sign": "E", "img": "L.jpg"}
                     ]
                 },
                 {
@@ -243,7 +243,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "M",
-                    "imgs": ["M.jpg", "N.jpg", "E.jpg", "5.jpg"],
+                    "imgs": ["N.jpg", "M.jpg", "E.jpg", "5.jpg"],
                     "correct": "M.jpg"
                 },
                 {
@@ -253,10 +253,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "E", "img": "E.jpg"},
-                        {"sign": "I", "img": "I.jpg"},
-                        {"sign": "B", "img": "B.jpg"},
-                        {"sign": "M", "img": "M.jpg"}
+                        {"sign": "E", "img": "I.jpg"},
+                        {"sign": "I", "img": "E.jpg"},
+                        {"sign": "B", "img": "M.jpg"},
+                        {"sign": "M", "img": "B.jpg"}
                     ]
                 },
                 {
@@ -288,7 +288,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "N",
-                    "imgs": ["N.jpg", "M.jpg", "E.jpg", "P.jpg"],
+                    "imgs": ["E.jpg", "M.jpg", "N.jpg", "P.jpg"],
                     "correct": "N.jpg"
                 },
                 {
@@ -298,9 +298,9 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "A", "img": "A.jpg"},
+                        {"sign": "A", "img": "M.jpg"},
                         {"sign": "L", "img": "L.jpg"},
-                        {"sign": "M", "img": "M.jpg"},
+                        {"sign": "M", "img": "A.jpg"},
                         {"sign": "N", "img": "N.jpg"}
                     ]
                 },
@@ -331,7 +331,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "O",
-                    "imgs": ["O.jpg", "L.jpg", "S.jpg", "Y.jpg"],
+                    "imgs": ["S.jpg", "L.jpg", "O.jpg", "Y.jpg"],
                     "correct": "O.jpg"
                 },
                 {
@@ -374,7 +374,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "P",
-                    "imgs": ["P.jpg", "M.jpg", "E.jpg", "O.jpg"],
+                    "imgs": ["O.jpg", "M.jpg", "E.jpg", "P.jpg"],
                     "correct": "P.jpg"
                 },
                 {
@@ -384,10 +384,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "A", "img": "A.jpg"},
-                        {"sign": "M", "img": "M.jpg"},
-                        {"sign": "O", "img": "O.jpg"},
-                        {"sign": "P", "img": "P.jpg"}
+                        {"sign": "A", "img": "M.jpg"},
+                        {"sign": "M", "img": "A.jpg"},
+                        {"sign": "O", "img": "P.jpg"},
+                        {"sign": "P", "img": "O.jpg"}
                     ]
                 },
                 {
@@ -417,7 +417,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "R",
-                    "imgs": ["R.jpg", "L.jpg", "Y.jpg", "2.jpg"],
+                    "imgs": ["L.jpg", "R.jpg", "Y.jpg", "2.jpg"],
                     "correct": "R.jpg"
                 },
                 {
@@ -427,10 +427,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "R", "img": "R.jpg"},
-                        {"sign": "O", "img": "O.jpg"},
-                        {"sign": "P", "img": "P.jpg"},
-                        {"sign": "N", "img": "N.jpg"}
+                        {"sign": "R", "img": "O.jpg"},
+                        {"sign": "O", "img": "P.jpg"},
+                        {"sign": "P", "img": "N.jpg"},
+                        {"sign": "N", "img": "R.jpg"}
                     ]
                 },
                 {
@@ -472,8 +472,8 @@
                     "pairs": [
                         {"sign": "P", "img": "P.jpg"},
                         {"sign": "I", "img": "I.jpg"},
-                        {"sign": "O", "img": "O.jpg"},
-                        {"sign": "S", "img": "S.jpg"}
+                        {"sign": "O", "img": "S.jpg"},
+                        {"sign": "S", "img": "O.jpg"}
                     ]
                 },
                 {
@@ -499,7 +499,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "T",
-                    "imgs": ["T.jpg", "S.jpg", "2.jpg", "R.jpg"],
+                    "imgs": ["2.jpg", "S.jpg", "T.jpg", "R.jpg"],
                     "correct": "T.jpg"
                 },
                 {
@@ -509,10 +509,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "O", "img": "O.jpg"},
-                        {"sign": "A", "img": "A.jpg"},
-                        {"sign": "E", "img": "E.jpg"},
-                        {"sign": "T", "img": "T.jpg"}
+                        {"sign": "O", "img": "T.jpg"},
+                        {"sign": "A", "img": "E.jpg"},
+                        {"sign": "E", "img": "A.jpg"},
+                        {"sign": "T", "img": "O.jpg"}
                     ]
                 },
                 {
@@ -549,9 +549,9 @@
                     "type": "pairs",
                     "pairs": [
                         {"sign": "U", "img": "U.jpg"},
-                        {"sign": "S", "img": "S.jpg"},
+                        {"sign": "S", "img": "L.jpg"},
                         {"sign": "P", "img": "P.jpg"},
-                        {"sign": "L", "img": "L.jpg"}
+                        {"sign": "L", "img": "S.jpg"}
                     ]
                 },
                 {
@@ -581,7 +581,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "W",
-                    "imgs": ["W.jpg", "L.jpg", "U.jpg", "A.jpg"],
+                    "imgs": ["A.jpg", "L.jpg", "U.jpg", "W.jpg"],
                     "correct": "W.jpg"
                 },
                 {
@@ -591,10 +591,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "U", "img": "U.jpg"},
-                        {"sign": "R", "img": "R.jpg"},
-                        {"sign": "W", "img": "W.jpg"},
-                        {"sign": "C", "img": "C.jpg"}
+                        {"sign": "U", "img": "W.jpg"},
+                        {"sign": "R", "img": "C.jpg"},
+                        {"sign": "W", "img": "U.jpg"},
+                        {"sign": "C", "img": "R.jpg"}
                     ]
                 },
                 {
@@ -663,7 +663,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "1",
-                    "imgs": ["1.jpg", "I.jpg", "2.jpg", "R.jpg"],
+                    "imgs": ["2.jpg", "I.jpg", "1.jpg", "R.jpg"],
                     "correct": "1.jpg"
                 },
                 {
@@ -674,9 +674,9 @@
                     "type": "pairs",
                     "pairs": [
                         {"sign": "A", "img": "A.jpg"},
-                        {"sign": "L", "img": "L.jpg"},
+                        {"sign": "L", "img": "1.jpg"},
                         {"sign": "O", "img": "O.jpg"},
-                        {"sign": "1", "img": "1.jpg"}
+                        {"sign": "1", "img": "L.jpg"}
                     ]
                 }
             ]
@@ -694,7 +694,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "2",
-                    "imgs": ["2.jpg", "1.jpg", "L.jpg", "C.jpg"],
+                    "imgs": ["1.jpg", "2.jpg", "L.jpg", "C.jpg"],
                     "correct": "2.jpg"
                 },
                 {
@@ -704,10 +704,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "S", "img": "S.jpg"},
-                        {"sign": "B", "img": "B.jpg"},
-                        {"sign": "R", "img": "R.jpg"},
-                        {"sign": "2", "img": "2.jpg"}
+                        {"sign": "S", "img": "B.jpg"},
+                        {"sign": "B", "img": "S.jpg"},
+                        {"sign": "R", "img": "2.jpg"},
+                        {"sign": "2", "img": "R.jpg"}
                     ]
                 }
             ]
@@ -725,7 +725,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "3",
-                    "imgs": ["3.jpg", "W.jpg", "N.jpg", "M.jpg"],
+                    "imgs": ["M.jpg", "W.jpg", "N.jpg", "3.jpg"],
                     "correct": "3.jpg"
                 },
                 {
@@ -735,10 +735,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "T", "img": "T.jpg"},
+                        {"sign": "T", "img": "3.jpg"},
                         {"sign": "U", "img": "U.jpg"},
                         {"sign": "C", "img": "C.jpg"},
-                        {"sign": "3", "img": "3.jpg"}
+                        {"sign": "3", "img": "T.jpg"}
                     ]
                 }
             ]
@@ -756,7 +756,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "4",
-                    "imgs": ["4.jpg", "M.jpg", "B.jpg", "E.jpg"],
+                    "imgs": ["E.jpg", "M.jpg", "B.jpg", "4.jpg"],
                     "correct": "4.jpg"
                 },
                 {
@@ -766,10 +766,10 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "P", "img": "P.jpg"},
-                        {"sign": "M", "img": "M.jpg"},
-                        {"sign": "Y", "img": "Y.jpg"},
-                        {"sign": "4", "img": "4.jpg"}
+                        {"sign": "P", "img": "Y.jpg"},
+                        {"sign": "M", "img": "4.jpg"},
+                        {"sign": "Y", "img": "P.jpg"},
+                        {"sign": "4", "img": "M.jpg"}
                     ]
                 }
             ]
@@ -787,7 +787,7 @@
                 {
                     "type": "choose-photo",
                     "sign": "5",
-                    "imgs": ["5.jpg", "M.jpg", "B.jpg", "N.jpg"],
+                    "imgs": ["N.jpg", "M.jpg", "B.jpg", "5.jpg"],
                     "correct": "5.jpg"
                 },
                 {
@@ -797,9 +797,9 @@
                 {
                     "type": "pairs",
                     "pairs": [
-                        {"sign": "1", "img": "1.jpg"},
+                        {"sign": "1", "img": "4.jpg"},
                         {"sign": "3", "img": "3.jpg"},
-                        {"sign": "4", "img": "4.jpg"},
+                        {"sign": "4", "img": "1.jpg"},
                         {"sign": "5", "img": "5.jpg"}
                     ]
                 },
