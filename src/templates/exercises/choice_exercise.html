@@ -3,7 +3,7 @@
         <h2>
             Wybierz zdjęcie przedstawiające: {{ex.sign}}
         </h2>
-    <div>
+    <div class="options-container">
         {% for img in ex.imgs %}
         <button type="button" onclick="checkPhoto('{{img}}', {{lp.index}})" class="choice {{img}}">
             <img src="{{url_for('static', path=img_path + img)}}" alt="{{img}}">
